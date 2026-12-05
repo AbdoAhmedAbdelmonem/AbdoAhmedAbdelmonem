@@ -25,7 +25,7 @@
   <img src="https://img.shields.io/badge/Huawei_Developer_Competition-2025_Finals-FF0000?style=for-the-badge&logo=huawei&logoColor=white" />
   <img src="https://img.shields.io/badge/Techne_Summit-Alexandria_2024-00BFFF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/IEEE_AlexSB-AleXtreme_Contest-00529B?style=for-the-badge&logo=ieee&logoColor=white" />
-  <img src="https://img.shields.io/badge/NASA_Space_App-Fall_2026-000000?style=for-the-badge&logo=internetofthings&logoColor=white" />
+  <img src="https://img.shields.io/badge/NASA_Space_App-Fall_2026-000000?style=for-the-badge&logo=internetofthings&logo=nasa=white" />
 </div>
 <br>
 
